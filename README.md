@@ -43,8 +43,18 @@ Oluşan dosya `dist/` klasöründe bulunur.
 
 ```text
 sd-piyasa-takip/
+├── index.html
+├── .github/workflows/pages.yml
 ├── piyasa_paneli.pyw
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
+
+## GitHub Pages
+
+Statik tanıtım sayfası `index.html` dosyasından oluşturulur. Depo ayarlarında **Settings → Pages → Build and deployment → Source** bölümünden **GitHub Actions** seçildiğinde, `main` dalına her gönderim sayfayı otomatik yayımlar:
+
+`https://salihduzenlidev.github.io/sd-piyasa-takip/`
+
+Bu sayfa masaüstü uygulamasını tanıtır; Tkinter uygulamasının kendisi Windows'ta çalışır.
