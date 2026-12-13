@@ -386,7 +386,8 @@ class ErgonomikPiyasaPaneli:
             with open(AYAR_DOSYASI, "w", encoding="utf-8") as dosya:
                 json.dump(veri, dosya, ensure_ascii=False, indent=2)
         except OSError as hata:
-            self.root.after(0, lambda: self.lbl_sistem_durum.config(text=f"Ayarlar kaydedilemedi: {hata}", fg=KIRMIZI))
+            mesaj = f"Ayarlar kaydedilemedi: {hata}"
+            self.root.after(0, lambda m=mesaj: self.lbl_sistem_durum.config(text=m, fg=KIRMIZI))
 
     @staticmethod
     def _ayarlari_yukle():

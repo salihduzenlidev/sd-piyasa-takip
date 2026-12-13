@@ -10,7 +10,7 @@
 - **Çift yönlü hedef alarmı:** Her kur için ayrı alt ve üst limit tanımlanabilir. Hedefe ulaşılınca sesli ve görsel uyarı verir; gizliyse pencereyi öne getirir.
 - **Sistem tepsisi:** Pencere kapatıldığında uygulama arka planda çalışmayı sürdürür.
 - **Tek örnek koruması:** Uygulama yeniden başlatılmaya çalışıldığında ikinci kopyayı açmak yerine mevcut pencereyi gösterir.
-- **Ayarların saklanması:** Miktarlar ve alarm limitleri `%LOCALAPPDATA%\\PiyasaTakip\\ayarlar.json` konumunda saklanır.
+- **Ayarların saklanması:** Miktarlar ve alarm limitleri `%LOCALAPPDATA%\PiyasaTakip\ayarlar.json` konumunda saklanır.
 
 ## Teknolojiler
 
